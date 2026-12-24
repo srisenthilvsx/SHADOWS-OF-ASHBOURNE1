@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#101923"/><stop offset="1" stop-color="#05080d"/></linearGradient><linearGradient id="fog"><stop stop-color="#30333a" stop-opacity=".05"/><stop offset="1" stop-color="#87909a" stop-opacity=".25"/></linearGradient></defs>
+<rect width="1200" height="650" fill="url(#g)"/><circle cx="920" cy="130" r="78" fill="#b8a78a" opacity=".18"/>
+<path d="M0 430 L90 370 150 410 220 300 300 400 390 330 470 420 550 290 640 410 730 330 820 410 900 300 980 400 1080 330 1200 420V650H0Z" fill="#0b1118"/>
+<g fill="#18232e"><path d="M100 420V260h110v160M250 420V190h160v230M470 420V250h140v170M680 420V210h190v210M930 420V270h120v150"/></g>
+<g stroke="#c0a77c" opacity=".28" stroke-width="3"><path d="M280 230h18v25h-18zM330 230h18v25h-18zM720 250h18v24h-18zM770 250h18v24h-18zM820 250h18v24h-18z"/></g>
+<rect width="1200" height="650" fill="url(#fog)"/><path d="M0 500 Q250 470 500 510T1200 500" fill="none" stroke="#aab1b8" opacity=".12" stroke-width="5"/>
+<text x="58" y="570" fill="#d0b98e" font-family="Georgia" font-size="26" letter-spacing="7">ASHBOURNE CENTRAL</text>
+<text x="60" y="605" fill="#87919b" font-family="Arial" font-size="14" letter-spacing="4">WEST PLATFORM</text></svg>

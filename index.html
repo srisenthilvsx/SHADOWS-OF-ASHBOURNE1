@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d13">
+  <meta name="description" content="SHADOWS OF ASHBOURNE: a psychological detective mystery.">
+  <title>SHADOWS OF ASHBOURNE</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#" id="brand-home">ASHBOURNE <span>CASE FILE 001</span></a>
+    <div class="top-actions">
+      <span id="save-status" class="save-status">LOCAL CASE FILE</span>
+      <button class="quiet-button" id="sound-toggle" aria-label="Toggle ambience">SOUND: OFF</button>
+    </div>
+  </header>
+  <main id="app">
+    <section id="menu-screen" class="screen menu-screen">
+      <div class="menu-copy">
+        <p class="eyebrow">A PSYCHOLOGICAL DETECTIVE MYSTERY</p>
+        <h1>SHADOWS<br><i>OF</i> ASHBOURNE</h1>
+        <p class="tagline">The past never disappeared.<br>Someone just rewrote it.</p>
+        <div class="menu-buttons">
+          <button class="primary-button" id="new-game">Begin investigation <span>↗</span></button>
+          <button class="secondary-button" id="continue-game">Continue case</button>
+          <button class="text-button" id="credits-button">Case notes</button>
+        </div>
+        <p class="menu-foot">FICTIONAL CASE · ASHBOURNE, ENGLAND · 2026</p>
+      </div>
+      <div class="menu-art" aria-hidden="true">
+        <div class="moon"></div><div class="cityline"></div><div class="rain"></div>
+        <div class="art-caption">BELLWETHER<br><span>QUARTER · ERASED</span></div>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen game-screen hidden">
+      <aside class="sidebar">
+        <div class="case-stamp">CASE <b>001</b><small>THE BELLWETHER FILE</small></div>
+        <div class="chapter-progress"><span id="chapter-label">PROLOGUE</span><span id="chapter-number">01 / 05</span></div>
+        <div class="progress-track"><i id="progress-fill"></i></div>
+        <nav class="side-nav">
+          <button id="nav-investigate" class="nav-item active"> <span>⌕</span> Investigation</button>
+          <button id="nav-evidence" class="nav-item"><span>▤</span> Evidence board <b id="evidence-count">0</b></button>
+          <button id="nav-journal" class="nav-item"><span>✎</span> Rowan's journal</button>
+          <button id="nav-people" class="nav-item"><span>♙</span> People</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <p>“Memory is a witness<br>that edits its testimony.”</p>
+          <span>ROWAN VALE · PRIVATE INVESTIGATOR</span>
+          <button id="save-button" class="save-button">SAVE CASE</button>
+          <button id="home-button" class="home-button">← Return to title</button>
+        </div>
+      </aside>
+
+      <section class="play-area">
+        <div class="scene-heading">
+          <div><p class="eyebrow" id="scene-kicker">ASHBOURNE · 2026</p><h2 id="scene-title">The Office</h2></div>
+          <span class="weather-tag" id="scene-weather">RAIN / 11°C</span>
+        </div>
+        <div class="scene-visual" id="scene-visual">
+          <div class="visual-overlay"></div>
+          <div class="visual-label" id="scene-label">ROWAN VALE'S OFFICE</div>
+        </div>
+        <div class="scene-body">
+          <div class="scene-text">
+            <p id="scene-description"></p>
+            <div id="scene-memory" class="memory-line"></div>
+          </div>
+          <div class="objective-card"><span>YOUR LEAD</span><p id="objective-text"></p><small id="clue-counter">0 / 0 EVIDENCE</small></div>
+        </div>
+        <div class="interaction-panel">
+          <div class="panel-heading"><span>AVAILABLE LEADS</span><span id="lead-hint">EXAMINE / SPEAK / DECIDE</span></div>
+          <div id="interaction-area" class="interaction-grid"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <div id="modal-layer" class="modal-layer hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <article class="modal-card">
+      <button id="modal-close" class="modal-close" aria-label="Close">×</button>
+      <div id="modal-content"></div>
+    </article>
+  </div>
+  <div id="toast" class="toast" aria-live="polite"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
